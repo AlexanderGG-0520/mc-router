@@ -8,9 +8,9 @@ require (
 	github.com/prometheus/client_model v0.6.3
 	github.com/sandertv/gophertunnel v1.63.0
 	gopkg.in/yaml.v3 v3.0.1
-	k8s.io/api v0.37.2
-	k8s.io/apimachinery v0.37.2
-	k8s.io/client-go v0.37.2
+	k8s.io/api v0.37.3
+	k8s.io/apimachinery v0.37.3
+	k8s.io/client-go v0.37.3
 )
 
 require (
